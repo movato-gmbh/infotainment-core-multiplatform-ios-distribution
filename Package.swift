@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MultiplatformInfotainment",
-            url: "https://github.com/movato-gmbh/infotainment-core-multiplatform-ios-distribution/releases/download/0.0.104/MultiplatformInfotainment.xcframework.zip",
-            checksum: "de599385fba4450f47e6045c80ecdc1a34ad8c03e066eacbfa270397918d9f87"
+            url: "https://github.com/movato-gmbh/infotainment-core-multiplatform-ios-distribution/releases/download/0.0.105/MultiplatformInfotainment.xcframework.zip",
+            checksum: "c338d39e2dcf5b5887cf43f84837a87a1869ce7c8e445809896993155e2482ab"
         )
     ]
 )
